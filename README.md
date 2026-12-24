@@ -10,7 +10,7 @@ I enjoy building practical tools and applications, but I'm equally interested in
 
 Many of my projects started with things I didn't understand yet. I wanted to explore the software lifecycle beyond writing application code — from APIs and databases to Linux servers, CI/CD, automated deployments, and maintenance.
 
-That curiosity led me to experiment across different technologies, identify knowledge gaps, and work through problems that weren't always covered during my training. It also sparked my interest in how AI-assisted development can be approached systematically, critically, and responsibly.
+That curiosity led me to experiment across different technologies, identify knowledge gaps, and work through problems that weren't always covered during my training. It also sparked my interest in how AI-assisted development and human–AI collaboration can be approached systematically, critically, and responsibly.
 
 ## 🧰 Featured projects
 
@@ -34,12 +34,18 @@ A hands-on exploration of running and maintaining services, including container 
 
 A local-first desktop application for recipe and meal planning, exploring UI structure, local persistence, automated testing, and cross-platform packaging. Currently in alpha testing.
 
-### [AI-Research-Framework](https://github.com/LarsOFinke/AI-Research-Framework)
-**LLMs · Prompt Engineering · Requirements Engineering · AI Quality Assurance**
+### [VERITAS](https://github.com/LarsOFinke/VERITAS)
+**LLMs · Research Methodology · Requirements Engineering · AI Quality Assurance**
 
-A self-initiated methodological framework for structured, evidence-based AI research. It explores how explicit instructions, bias mitigation, evidence classification, and quality gates can support more reliable and transparent interactions with large language models.
+*Verification, Epistemic Research, Inquiry, Transparency and Self-Correction.*
 
-The project focuses on conceptual design, systematic problem-solving, and technical documentation rather than application code. Its effectiveness has not yet been systematically evaluated.
+A self-initiated research and development project exploring structured critical inquiry, constructive discourse, and responsible human–AI collaboration.
+
+VERITAS combines explicit AI instructions, bias mitigation, evidence classification, systematic verification, and quality gates within an evolving methodological framework.
+
+The project follows a documented scientific development workflow, including a research roadmap, case studies, decision records, testable hypotheses, and an evaluation protocol designed to support future independent validation and scientific publication.
+
+Its current focus is methodological development and conceptual exploration rather than application code. Its effectiveness has not yet been systematically validated.
 
 ## 🧭 How I approach development
 
@@ -61,15 +67,23 @@ However, I don't treat AI-generated output as inherently correct. My focus is on
 
 Security-sensitive logic, database changes, networking, and infrastructure configuration deserve more attention than routine implementation details.
 
-My [AI Research Framework](https://github.com/LarsOFinke/AI-Research-Framework) grew out of a broader interest in the limitations of generative AI, particularly:
+My research project [VERITAS](https://github.com/LarsOFinke/VERITAS) grew out of a broader interest in the limitations of generative AI and the potential of structured human–AI collaboration, particularly:
 
 - Confirmation bias and uncritical agreement (sycophancy)
 - Ambiguous requirements and differing interpretations
 - Unsupported claims and insufficient evidence
 - Systematic verification and quality assurance
 - Recognizing uncertainty and correcting incorrect assumptions
+- Constructive discourse and collaborative knowledge development
+- Transparent and reproducible research processes
 
-These principles also influence how I approach software development: questioning assumptions, investigating unexpected behavior, and being willing to revise a solution when new evidence challenges the original approach.
+VERITAS explores how AI can support critical thinking rather than merely reinforce existing beliefs. The project itself is developed through documented human–AI collaboration, with an emphasis on transparency, self-correction, and future empirical evaluation.
+
+Its guiding principles also influence how I approach software development: questioning assumptions, investigating unexpected behavior, and being willing to revise a solution when new evidence challenges the original approach.
+
+> We seek understanding, not victory.
+>
+> We gather knowledge, not ammunition.
 
 **AI is a tool for implementation, exploration, and learning — not a substitute for technical understanding or responsibility.**
 
@@ -84,6 +98,7 @@ These principles also influence how I approach software development: questioning
 | Quality & maintainability | Automated testing, debugging, refactoring, technical documentation |
 | AI-assisted development | Coding agents, prompt engineering, structured AI workflows |
 | Methodological exploration | Requirements clarification, evidence evaluation, bias mitigation, quality gates |
+| Research & evaluation | Hypothesis development, decision documentation, evaluation design, research transparency |
 
 ## 🤝 What I'm looking for
 
