@@ -16,45 +16,118 @@ It also shaped a broader interest: understanding how AI-assisted development can
 
 ## 🧰 Featured projects
 
-### [WoSB-Website](https://github.com/LarsOFinke/WoSB-Website)
+My projects cover different aspects of software development — from building full-stack applications and automating Linux systems to deploying services and exploring more reliable human–AI workflows.
 
-**Java · Spring Boot · Vue 3 · PostgreSQL · Flyway · Docker**
+### 1. [WoSB – Royal Blackwater Fleet](https://github.com/LarsOFinke/WoSB-Website)
 
-A full-stack fleet operations application focused on backend architecture, REST API design, database migrations, automated testing, and deployment workflows.
+**Java 21 · Spring Boot 4 · Vue 3 · PostgreSQL · Flyway · OpenAPI · Docker · NGINX**
 
-### [Linux-Utilities](https://github.com/LarsOFinke/Linux-Utilities)
+A full-stack fleet operations portal for *World of Sea Battle*, developed with a focus on maintainable backend architecture, API design, and reliable deployment.
 
-**Python · Bash · Linux · SSH**
+The application combines a Vue 3 frontend with a Java/Spring Boot backend and PostgreSQL persistence. Its backend follows a clearly separated architecture: controllers handle HTTP endpoints, services encapsulate business logic and transactions, repositories manage database access, and mappers provide explicit conversion boundaries.
 
-A collection of practical Linux administration and automation tools, focusing on reusable scripts, safe installation, system integrity, and simplifying everyday workflows.
+Key areas of implementation include:
 
-### [Cooking-Planner](https://github.com/LarsOFinke/Cooking-Planner)
+- REST API design and contract management using OpenAPI.
+- Spring Security and structured backend architecture.
+- Database schema management and versioned migrations with Flyway.
+- Separation of frontend, backend, and infrastructure concerns.
+- Automated Java, frontend, integration, and infrastructure tests.
+- CI/CD workflows and reproducible release builds.
+- Checksum-protected release artifacts and automated deployment.
+- Separate test and production environments.
+- Deployment and recovery workflows designed for maintainability.
 
-**Python · Kivy · SQLite · SQLAlchemy · GitHub Actions**
+This project represents my main practical focus in application development, particularly backend engineering, system architecture, and the complete lifecycle of a web application.
 
-A local-first desktop application for recipe and meal planning, exploring UI structure, local persistence, automated testing, and cross-platform packaging. Currently in alpha testing.
+### 2. [Linux-Utilities](https://github.com/LarsOFinke/Linux-Utilities)
 
-### [PI-Server-Infrastructure](https://github.com/LarsOFinke/PI-Server-Infrastructure)
+**Python · Bash · Linux · SSH · CLI · Automation**
 
-**Linux · Docker Compose · NGINX · PostgreSQL · Bash**
+A modular collection of Linux administration and automation tools designed to simplify recurring system tasks and provide reusable, maintainable utilities.
 
-A hands-on infrastructure project exploring how to deploy and maintain services, including container networking, deployment automation, access restrictions, backups, and recovery.
+The project has evolved beyond individual shell scripts into a centralized management environment for installing, updating, and removing independent tools and system components.
 
-### [VERITAS](https://github.com/LarsOFinke/VERITAS)
+Key areas of implementation include:
+
+- Modular architecture with clearly separated functional components.
+- Interactive CLI and explicit command-line operation.
+- Centralized setup, update, and uninstall workflows.
+- Independent module installation and removal.
+- Local and remote execution via SSH.
+- User-level and system-wide installation modes.
+- Registry-based tracking of installed components.
+- File-integrity checks before replacing existing installations.
+- Build dependency detection and controlled installation handling.
+- Packaging of commands into standalone Linux executables.
+
+The project explores practical automation, safe system modifications, software distribution, and the challenges of maintaining tools across different Linux environments.
+
+### 3. [Cooking-Planner](https://github.com/LarsOFinke/Cooking-Planner)
+
+**Python · Kivy · SQLAlchemy · SQLite · GitHub Actions · Pytest**
+
+A local-first desktop application for browsing recipes, planning meals, estimating ingredient costs, and preparing shopping lists.
+
+The application targets Windows and Linux and supports both English and German recipes. It uses a Kivy-based graphical interface connected to local Python services, with SQLAlchemy and SQLite handling persistent data.
+
+Key areas of implementation include:
+
+- Separation of frontend, backend services, and data access.
+- Local database persistence and structured data management.
+- Recipe browsing, filtering, and detailed cooking instructions.
+- Meal planning with days, meal slots, and serving quantities.
+- Ingredient management and cost estimation.
+- Automated frontend and backend testing.
+- Code quality checks and test coverage requirements.
+- Cross-platform packaging for Linux and Windows.
+- Automated quality checks and package builds through GitHub Actions.
+
+This project focuses on translating a practical everyday problem into a usable desktop application, while exploring application architecture, data persistence, testing, and distribution.
+
+**Project status:** Active development / Alpha testing.
+
+### 4. [PI-Server-Infrastructure](https://github.com/LarsOFinke/PI-Server-Infrastructure)
+
+**Linux · Docker Compose · NGINX · PostgreSQL · Bash · Uptime Kuma**
+
+A modular infrastructure setup for Raspberry Pi and Debian-based hosts, designed to make server provisioning and service management reproducible and maintainable.
+
+The project provides an automated foundation for running containerized services, including reverse proxying, database services, monitoring, and backup workflows.
+
+Key areas of implementation include:
+
+- Modular host provisioning and configuration.
+- Docker Compose-based service orchestration.
+- NGINX reverse proxy configuration.
+- PostgreSQL deployment and initialization.
+- Monitoring with Uptime Kuma.
+- SSH hardening and firewall configuration.
+- Environment-based configuration management.
+- Reusable shell libraries for logging, validation, and error handling.
+- Automated service management and health checks.
+- Database and data backup and restore workflows.
+- Separate Raspberry Pi and VPS deployment configurations.
+
+The project also integrates with Linux-Utilities through a shared VPS gateway component, demonstrating how independently developed tools can be combined into a larger infrastructure setup.
+
+### 5. [VERITAS](https://github.com/LarsOFinke/VERITAS)
 
 **LLMs · Research Methodology · Requirements Engineering · AI Quality Assurance**
 
 *Verification, Epistemic Research, Inquiry, Transparency and Self-Correction.*
 
-An independently initiated research and development project exploring structured critical inquiry, evidence-based reasoning, and responsible human–AI collaboration.
+An independently initiated research and development project that emerged from practical experience with AI-assisted work in professional contexts.
 
-VERITAS emerged from practical experience and observations gained through working with AI in professional contexts. Recurring patterns, limitations, failure modes, and opportunities in AI-assisted workflows raised broader questions about how human–AI collaboration can be made more transparent, reliable, and methodologically sound.
+Recurring observations about limitations, failure modes, and opportunities in human–AI collaboration led to the idea of systematizing these experiences into a structured methodological framework.
 
-The project aims to systematize these observations into an evolving methodological framework combining explicit AI instructions, bias mitigation, evidence classification, systematic verification, and quality gates.
+VERITAS explores evidence-based reasoning, critical inquiry, bias mitigation, transparent verification, and responsible human–AI collaboration.
 
-Its development follows a documented research workflow, including a roadmap, case studies, decision records, testable hypotheses, and an evaluation protocol designed to support future independent validation.
+Its development includes documented research workflows, case studies, decision records, testable hypotheses, and an evaluation protocol intended to support future independent validation.
 
-VERITAS is currently focused on methodological development and conceptual exploration rather than application code. Practical observations inform its development, but its effectiveness has not yet been systematically validated.
+The project represents a methodological extension of my practical work with AI: not merely using AI to accelerate development, but examining how its contributions can be critically evaluated and integrated into reliable workflows.
+
+**Project status:** Ongoing methodological development. Its practical effectiveness has not yet been systematically validated.
 
 ## 🧭 How I approach development
 
